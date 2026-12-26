@@ -1,0 +1,12 @@
+[package]
+name = "health-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+zbus.workspace = true
+rustix = { version = "1", features = ["fs"] }
+futures-util.workspace = true
+tokio.workspace = true

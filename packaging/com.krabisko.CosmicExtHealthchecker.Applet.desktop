@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Health Checker
+Comment=Drive and system health in the panel
+Exec=@BIN@/cosmic-ext-healthchecker-applet
+Icon=com.krabisko.CosmicExtHealthchecker-symbolic
+Terminal=false
+Categories=COSMIC;
+Keywords=COSMIC;Applet;Health;SMART;Disk;
+StartupNotify=true
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicShrinkable=true
+X-CosmicHoverPopup=Auto
+X-OverflowPriority=10

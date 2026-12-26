@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Health Checker
+Comment=Drive and system health
+Exec=@BIN@/cosmic-ext-healthchecker
+Icon=com.krabisko.CosmicExtHealthchecker-symbolic
+Terminal=false
+Categories=COSMIC;System;Monitor;
+Keywords=Health;SMART;Disk;Temperature;
+StartupWMClass=com.krabisko.CosmicExtHealthchecker

@@ -1,0 +1,12 @@
+[package]
+name = "cosmic-ext-healthchecker-applet"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+health-core.workspace = true
+tokio = { workspace = true, features = ["process"] }
+
+[dependencies.libcosmic]
+workspace = true
+features = ["applet", "surface-message"]

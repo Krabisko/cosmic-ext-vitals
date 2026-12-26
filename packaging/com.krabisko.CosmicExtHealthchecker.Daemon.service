@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=com.krabisko.CosmicExtHealthchecker.Daemon
+Exec=@BIN@/cosmic-ext-healthcheckerd
+SystemdService=cosmic-ext-healthcheckerd.service

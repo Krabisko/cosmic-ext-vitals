@@ -1,0 +1,12 @@
+[package]
+name = "cosmic-ext-healthchecker"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+health-core.workspace = true
+tokio = { workspace = true }
+
+[dependencies.libcosmic]
+workspace = true
+features = ["single-instance"]
