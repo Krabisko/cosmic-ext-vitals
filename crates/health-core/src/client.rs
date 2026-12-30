@@ -1,7 +1,7 @@
 use crate::model::Snapshot;
 use crate::{BUS_NAME, BUS_PATH, SCHEMA};
 
-#[zbus::proxy(interface = "com.krabisko.CosmicExtHealthchecker.Daemon")]
+#[zbus::proxy(interface = "com.krabisko.CosmicExtVitals.Daemon")]
 pub trait Daemon {
     fn snapshot(&self) -> zbus::Result<String>;
     fn refresh(&self) -> zbus::Result<()>;

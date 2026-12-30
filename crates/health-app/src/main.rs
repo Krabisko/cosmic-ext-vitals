@@ -116,8 +116,8 @@ impl cosmic::Application for App {
         }
         nav.activate_position(0);
         let mut app = App { core, nav, snapshot: None };
-        app.set_header_title("Health Checker".into());
-        let title = app.core.main_window_id().map_or_else(Task::none, |id| app.set_window_title("Health Checker".into(), id));
+        app.set_header_title("Vitals".into());
+        let title = app.core.main_window_id().map_or_else(Task::none, |id| app.set_window_title("Vitals".into(), id));
         (app, title)
     }
 
@@ -157,7 +157,7 @@ impl cosmic::Application for App {
                 Page::Sensors => sensors(s),
             });
         } else {
-            items.push(widget::text::body("Start it with: systemctl --user start cosmic-ext-healthcheckerd").into());
+            items.push(widget::text::body("Start it with: systemctl --user start cosmic-ext-vitalsd").into());
         }
         widget::scrollable(widget::container(settings::view_column(items).max_width(800.0)).width(Length::Fill).align_x(Alignment::Center)).into()
     }

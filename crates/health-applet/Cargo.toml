@@ -1,5 +1,5 @@
 [package]
-name = "cosmic-ext-healthchecker-applet"
+name = "cosmic-ext-vitals-applet"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

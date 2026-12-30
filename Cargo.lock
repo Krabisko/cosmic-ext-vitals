@@ -966,7 +966,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "cosmic-ext-healthchecker"
+name = "cosmic-ext-vitals"
 version = "0.1.0"
 dependencies = [
  "health-core",
@@ -975,7 +975,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "cosmic-ext-healthchecker-applet"
+name = "cosmic-ext-vitals-applet"
 version = "0.1.0"
 dependencies = [
  "health-core",
@@ -984,7 +984,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "cosmic-ext-healthcheckerd"
+name = "cosmic-ext-vitalsd"
 version = "0.1.0"
 dependencies = [
  "health-core",

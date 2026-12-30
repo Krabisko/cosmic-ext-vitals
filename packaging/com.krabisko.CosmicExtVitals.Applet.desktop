@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
-Name=Health Checker
+Name=Vitals
 Comment=Drive and system health in the panel
-Exec=@BIN@/cosmic-ext-healthchecker-applet
-Icon=com.krabisko.CosmicExtHealthchecker-symbolic
+Exec=@BIN@/cosmic-ext-vitals-applet
+Icon=com.krabisko.CosmicExtVitals-symbolic
 Terminal=false
 Categories=COSMIC;
 Keywords=COSMIC;Applet;Health;SMART;Disk;

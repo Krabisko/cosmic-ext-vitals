@@ -12,8 +12,8 @@ use health_core::model::{Level, Snapshot};
 use health_core::view::{self, Status};
 use health_core::{client, now};
 
-const ID: &str = "com.krabisko.CosmicExtHealthchecker.Applet";
-const APP: &str = "cosmic-ext-healthchecker";
+const ID: &str = "com.krabisko.CosmicExtVitals.Applet";
+const APP: &str = "cosmic-ext-vitals";
 
 struct Applet {
     core: Core,
@@ -78,7 +78,7 @@ impl Applet {
         let Some(s) = &self.snapshot else {
             return column
                 .push(widget::text::body(view::headline(None)))
-                .push(widget::button::standard("Open Health Checker").on_press(Message::OpenApp))
+                .push(widget::button::standard("Open Vitals").on_press(Message::OpenApp))
                 .into();
         };
         let active: Vec<_> = s.findings.iter().filter(|f| !f.acked).collect();
@@ -124,7 +124,7 @@ impl Applet {
         column
             .push(widget::text::caption(format!("Checked {}", view::age(now(), s.taken_at))))
             .push(widget::row::with_capacity(2)
-                .push(widget::button::standard("Open Health Checker").on_press(Message::OpenApp))
+                .push(widget::button::standard("Open Vitals").on_press(Message::OpenApp))
                 .push(widget::button::standard("Refresh").on_press(Message::Refresh))
                 .spacing(8))
             .into()

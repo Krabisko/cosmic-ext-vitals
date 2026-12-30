@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=com.krabisko.CosmicExtVitals.Daemon
+Exec=@BIN@/cosmic-ext-vitalsd
+SystemdService=cosmic-ext-vitalsd.service

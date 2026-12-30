@@ -1,4 +1,8 @@
-# cosmic-ext-healthchecker
+# cosmic-ext-vitals
+
+![Vitals showing drive and system health](docs/showcase.webp)
+
+[Watch the full video](../../releases/latest)
 
 Drive and system health for the COSMIC desktop: an app, a panel applet and a small user service.
 It reads SMART data through UDisks2, so nothing runs as root, and it leaves sleeping disks alone.
@@ -8,6 +12,7 @@ pressure and out-of-memory kills, CPU temperature and throttling, failed systemd
 battery wear. Other hwmon sensors are shown but never raise an alarm.
 
 ## Install
+
 
 Needs Rust and `udisks2`.
 

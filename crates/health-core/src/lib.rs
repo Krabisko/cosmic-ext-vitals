@@ -5,9 +5,9 @@ pub mod model;
 pub mod rules;
 pub mod view;
 
-pub const APP_ID: &str = "com.krabisko.CosmicExtHealthchecker";
-pub const BUS_NAME: &str = "com.krabisko.CosmicExtHealthchecker.Daemon";
-pub const BUS_PATH: &str = "/com/krabisko/CosmicExtHealthchecker";
+pub const APP_ID: &str = "com.krabisko.CosmicExtVitals";
+pub const BUS_NAME: &str = "com.krabisko.CosmicExtVitals.Daemon";
+pub const BUS_PATH: &str = "/com/krabisko/CosmicExtVitals";
 pub const SCHEMA: u32 = 1;
 
 pub fn now() -> u64 {

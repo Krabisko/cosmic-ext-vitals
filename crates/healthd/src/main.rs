@@ -27,7 +27,7 @@ struct Service {
     force: Arc<std::sync::atomic::AtomicBool>,
 }
 
-#[zbus::interface(name = "com.krabisko.CosmicExtHealthchecker.Daemon")]
+#[zbus::interface(name = "com.krabisko.CosmicExtVitals.Daemon")]
 impl Service {
     async fn snapshot(&self) -> String {
         serde_json::to_string(&self.shared.read().await.snapshot).unwrap_or_default()
@@ -53,7 +53,7 @@ impl Service {
 
 fn state_path() -> PathBuf {
     let base = std::env::var_os("XDG_STATE_HOME").map(PathBuf::from).unwrap_or_else(|| PathBuf::from(std::env::var_os("HOME").unwrap_or_default()).join(".local/state"));
-    base.join("cosmic-ext-healthchecker/state.json")
+    base.join("cosmic-ext-vitals/state.json")
 }
 
 fn load() -> State {
@@ -90,7 +90,7 @@ async fn notify(bus: &zbus::Connection, fresh: &[Finding]) -> bool {
     let body = if fresh.len() == 1 { first.advice.clone() } else { fresh.iter().map(|f| f.title.as_str()).collect::<Vec<_>>().join("\n") };
     let urgency: u8 = if fresh.iter().any(|f| f.level == Level::Critical) { 2 } else { 1 };
     let hints = HashMap::from([("urgency", Value::from(urgency)), ("desktop-entry", Value::from(health_core::APP_ID))]);
-    let args = ("Health Checker", 0u32, "drive-harddisk-symbolic", summary.as_str(), body.as_str(), Vec::<&str>::new(), hints, -1i32);
+    let args = ("Vitals", 0u32, "drive-harddisk-symbolic", summary.as_str(), body.as_str(), Vec::<&str>::new(), hints, -1i32);
     let sent = bus.call_method(Some("org.freedesktop.Notifications"), "/org/freedesktop/Notifications", Some("org.freedesktop.Notifications"), "Notify", &args).await;
     if let Err(e) = &sent {
         eprintln!("notification failed, will retry: {e}");

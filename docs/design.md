@@ -1,4 +1,4 @@
-# cosmic-ext-healthchecker: design (2026-12-26)
+# cosmic-ext-vitals: design (2026-12-26)
 
 A COSMIC app and panel applet that give a plain verdict (OK, Attention, Critical, Unknown)
 for drives and the rest of the PC. No root, never wakes a sleeping disk, never alarms on a

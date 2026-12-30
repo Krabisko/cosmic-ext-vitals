@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Vitals
+Comment=Drive and system health
+Exec=@BIN@/cosmic-ext-vitals
+Icon=com.krabisko.CosmicExtVitals-symbolic
+Terminal=false
+Categories=COSMIC;System;Monitor;
+Keywords=Health;SMART;Disk;Temperature;
+StartupWMClass=com.krabisko.CosmicExtVitals

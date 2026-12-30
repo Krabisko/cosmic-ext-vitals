@@ -1,0 +1,11 @@
+[Unit]
+Description=Drive and system health monitor
+
+[Service]
+Type=dbus
+BusName=com.krabisko.CosmicExtVitals.Daemon
+ExecStart=@BIN@/cosmic-ext-vitalsd
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
