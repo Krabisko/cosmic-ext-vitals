@@ -5,6 +5,7 @@ members = ["crates/health-core", "crates/healthd", "crates/health-app", "crates/
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 [workspace.dependencies]
 health-core = { path = "crates/health-core" }
