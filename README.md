@@ -14,9 +14,11 @@ battery wear. Other hwmon sensors are shown but never raise an alarm.
 ## Install
 
 
-Needs Rust and `udisks2`.
+Needs Rust, a C compiler, `pkg-config`, the wayland and libxkbcommon development files, and `udisks2`.
 
 ```sh
+git clone https://github.com/Krabisko/cosmic-ext-vitals.git
+cd cosmic-ext-vitals
 ./install.sh            # build and install into ~/.local, start the service
 ./install.sh --remove   # take it away again
 ```
@@ -33,3 +35,7 @@ Then add the applet under Settings, Desktop, Panel, Applets.
 | `crates/health-applet` | the panel applet |
 
 Design and the list of things left for later: [docs/design.md](docs/design.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE). COSMIC belongs to System76; this project is not connected with them.
